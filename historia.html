@@ -1,0 +1,118 @@
+<!-- /historia.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nossa história — Oliz e Aguiar</title>
+    <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">
+            <img src="./logoNavBar.png" alt="Logo Oliz e Aguiar" />
+        </a>
+        <button class="hamburger" aria-label="Abrir menu" aria-expanded="false">
+            <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+        <nav class="nav">
+            <ul class="nav-list">
+                <li class="nav-item has-drop">
+                    <button class="drop-toggle" aria-haspopup="true" aria-expanded="false">Profissionais</button>
+                    <ul class="drop-menu">
+                        <li><a href="anderson.html">Dr. Ânderson de Brito Oliz (Cível)</a></li>
+                        <li><a href="nucia.html">Dra. Núcia Aguiar (Previdenciária)</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-drop">
+                    <button class="drop-toggle" aria-haspopup="true" aria-expanded="false">Jurisprudências</button>
+                    <ul class="drop-menu">
+                        <li><a href="jurisprudenciaCivel.html">Cível</a></li>
+                        <li><a href="jurisprudenciaPrevidenciaria.html">Previdenciária</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="valores.html">Valores de serviços (EPROC)</a></li>
+                <li class="nav-item"><a href="historia.html">Nossa história</a></li>
+                <li class="nav-item"><a href="index.html#duvidas">Dúvidas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <article class="story">
+            <h1>Nossa <b>história</b></h1>
+            <img class="imagemHistoria" src="./foto-nossa-história.jpg" alt="fotoDosAdvogadoEmBrasilia">
+            <p>
+                A Oliz e Aguiar nasceu do encontro entre técnica, ética e vontade genuína de servir.
+                Construímos uma advocacia que equilibra estratégia e acolhimento, entregando segurança
+                em momentos decisivos da vida dos nossos clientes.
+            </p>
+            <p>
+                Valorizamos o diálogo, a transparência e o compromisso com resultados sustentáveis.
+                Crescemos com cada caso, sem perder de vista o que mais importa: pessoas.
+            </p>
+            <p>
+                Porto Alegre é nossa casa e nosso ponto de partida. De aqui, cuidamos de histórias,
+                contratos e direitos com o respeito que merecem.
+            </p>
+        </article>
+    </main>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-about">
+                <h3>Oliz e Aguiar Advogados Associados</h3>
+                <p>Atuação nas áreas Cível e Previdenciária, com ética, transparência e acolhimento.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Links úteis</h4>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="anderson.html">Dr. Ânderson de Brito Oliz</a></li>
+                    <li><a href="nucia.html">Dra. Núcia Aguiar</a></li>
+                    <li><a href="jurisprudenciaCivel.html">Jurisprudência Cível</a></li>
+                    <li><a href="jurisprudenciaPrevidenciaria.html">Jurisprudência Previdênciaria</a></li>
+                    <li><a href="valores.html">Valores (EPROC)</a></li>
+                    <li><a href="historia.html">Nossa história</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Contato</h4>
+                <p>Email: oliz.aguiar.@gmailcom</p>
+                <p>Telefone: (51) 98171-2112</p>
+                <p>Endereço: Rua Natércia Cunha Veloso, 25 - Alto Petrópolis - Porto Alegre - RS</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Oliz e Aguiar Advogados Associados. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+
+    <a class="whatsapp-float"
+        href="https://wa.me/5551981712112?text=Olá,%20quero%20conhecer%20a%20história%20do%20escritório."
+        target="_blank" rel="noopener" aria-label="Abrir conversa no WhatsApp">
+        <span class="wa-icon"><img src="./whatsapp.png" alt="imagem-whatsapp"></span>
+    </a>
+    <!-- Botão e container do VLibras -->
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div class="vw-plugin-top-wrapper"></div>
+        </div>
+    </div>
+
+    <!-- Script do VLibras -->
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+    <script src="./main.js"></script>
+</body>
+
+</html>

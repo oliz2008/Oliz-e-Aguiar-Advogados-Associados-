@@ -1,0 +1,158 @@
+<!-- /index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Oliz e Aguiar Advogados Associados</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">
+      <img src="./logoNavBar.png" alt="Logo Oliz e Aguiar" />
+    </a>
+    <button class="hamburger" aria-label="Abrir menu" aria-expanded="false">
+      <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+    </button>
+
+    <nav class="nav">
+      <ul class="nav-list">
+        <li class="nav-item has-drop">
+          <button class="drop-toggle" aria-haspopup="true" aria-expanded="false">Profissionais</button>
+          <ul class="drop-menu">
+            <li><a href="anderson.html">Dr. Ânderson de Brito Oliz (Cível)</a></li>
+            <li><a href="nucia.html">Dra. Núcia Aguiar (Previdenciária)</a></li>
+          </ul>
+        </li>
+        <li class="nav-item has-drop">
+          <button class="drop-toggle" aria-haspopup="true" aria-expanded="false">Jurisprudências</button>
+          <ul class="drop-menu">
+            <li><a href="jurisprudenciaCivel.html">Cível</a></li>
+            <li><a href="jurisprudenciaPrevidenciaria.html">Previdenciária</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a href="valores.html">Valores de serviços (EPROC)</a></li>
+        <li class="nav-item"><a href="historia.html">Nossa história</a></li>
+        <li class="nav-item"><a href="#duvidas">Dúvidas</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <img src="./logoInicio.png" alt="logo-inicio">
+      <h1>Defesa técnica com <b>humanidade</b></h1>
+      <p>Atuação estratégica nas áreas Cível e Previdenciária, com foco em resultados e acolhimento real.</p>
+      <a class="cta" href="#duvidas">Fale conosco</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="cards" id="cards">
+      <article class="card">
+        <h2>Direito <b>Civil </b></h2>
+        <p>Ações Cíveis, Interdições, Adequação LGPD, Indenizatórias, Inventário e Partilha de Bens.</p>
+        <a class="link" href="anderson.html">Conheça o advogado</a>
+      </article>
+      <article class="card">
+        <h2>Direito <b>Previdenciário</b></h2>
+        <p>Auxilio Doença, Pensão por Morte, Encaminhamento INSS, Aposentadorias e Simulações, Benefícos Assisteciais
+          (LOAS).</p>
+        <a class="link" href="nucia.html">Conheça a advogada</a>
+      </article>
+      <article class="card">
+        <h2>Transparência</h2>
+        <p>Consulta de valores baseada em referência pública do EPROC. Verifique os valores do serviço.</p>
+        <a class="link" href="valores.html">Ver valores</a>
+      </article>
+    </section>
+
+    <section id="duvidas" class="form-section">
+      <h2><b>Dúvidas</b> e <b>contato</b></h2>
+      <p>Envie sua pergunta. Retornaremos no mesmo dia útil.</p>
+      <form action="https://formsubmit.co/oliz.aguiar@gmail.com" method="post" class="form">
+        <div class="form-group">
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" name="nome" placeholder="seu nome" required />
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="seu.email@aqui.com" required />
+        </div>
+        <div class="form-group">
+          <label for="telefone">Telefone (opcional)</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(51) 99999-9999" />
+        </div>
+        <div class="form-group">
+          <label for="assunto">Assunto</label>
+          <input type="text" id="assunto" name="assunto" placeholder="cível ou previdenciário" required />
+        </div>
+        <div class="form-group">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="5" placeholder="digite sua situação aqui" required></textarea>
+        </div>
+        <input type="hidden" name="_next" value="https://oliz2008.github.io/Oliz-e-Aguiar-Advogados-Associados-/obrigado.html">
+        <button type="submit" class="btn">Enviar</button>
+      </form>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <h3>Oliz e Aguiar Advogados Associados</h3>
+        <p>Atuação nas áreas Cível e Previdenciária, com ética, transparência e acolhimento.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Links úteis</h4>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="anderson.html">Dr. Ânderson de Brito Oliz</a></li>
+          <li><a href="nucia.html">Dra. Núcia Aguiar</a></li>
+          <li><a href="jurisprudenciaCivel.html">Jurisprudência Cível</a></li>
+          <li><a href="jurisprudenciaPrevidenciaria.html">Jurisprudência Previdênciaria</a></li>
+          <li><a href="valores.html">Valores (EPROC)</a></li>
+          <li><a href="historia.html">Nossa história</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contato</h4>
+        <p>Email: oliz.aguiar@gmail.com</p>
+        <p>Telefone: (51) 98171-2112</p>
+        <p>Endereço: Rua Natércia Cunha Veloso, 25 - Alto Petrópolis - Porto Alegre - RS</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2025 Oliz e Aguiar Advogados Associados. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+
+  <!-- Botão flutuante de WhatsApp -->
+  <a class="whatsapp-float" href="https://wa.me/5551981712112?text=Olá!%20Gostaria%20de%20mais%20informações."
+    target="_blank" rel="noopener" aria-label="Abrir conversa no WhatsApp">
+    <span class="wa-icon"><img src="./whatsapp.png" alt="imagem-whatsapp"></span>
+  </a>
+  <!-- Botão e container do VLibras -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+
+  <!-- Script do VLibras -->
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+
+  <script src="./main.js"></script>
+</body>
+
+</html>
